@@ -5,12 +5,15 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "black>=26.3.1",
     "chromadb>=1.5.5",
     "fastapi>=0.135.2",
+    "isort>=8.0.1",
     "langchain>=1.2.13",
     "langchain-chroma>=1.1.0",
     "langchain-community>=0.4.1",
     "langchain-ollama>=1.0.1",
     "pypdf>=6.9.2",
+    "python-dotenv>=1.2.2",
     "uvicorn>=0.42.0",
 ]
